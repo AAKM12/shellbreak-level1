@@ -90,6 +90,7 @@ import os
 
 if not os.path.exists("key.txt"):
     with open("key.txt", "w") as f:
-        f.write("M81a045A7^ZA398!@yBLm$rgzz&$!%A60")
+        f.write("M81a045A7^ZA398!@yBLm$rgzz&$!%A60"\
+               "git https://github.com/AAKM12/shellbreak-2/blob/main/level2.py")
 
 
